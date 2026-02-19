@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 800px;
+    gap: 10px;
+}
+
+button {
+    flex: 0 0 calc(25% - 10px);
+    aspect-ratio: 1 / 1;
+    border-radius: 100px;
+    font-size: 75px;
+    gap: 5rem;
+    background-color: lightgrey;
+}
+
+.display {
+    border-radius: 20px;
+    margin-bottom: 30px;
+    width: 800px;
+    height: 8rem;
+    font-size: 5rem;
+    justify-items: flex-end;
+    border-color: solid black;
+}
+
